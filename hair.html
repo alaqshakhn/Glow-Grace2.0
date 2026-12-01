@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Glow & Grace haircut and styling inspiration — Butterfly Cut, Wolf Cut, Long Layers, V-Cut, Feather Cut, and Curtain Layers.">
+    <title>Haircut Reference | Glow &amp; Grace</title>
+
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Italianno&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="logo" href="index.html#home" aria-label="Glow and Grace Home">
+                <img src="assets/logo.jpg" alt="Glow and Grace Logo" width="52" height="52">
+                <span class="brand-name">Glow &amp; Grace</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="primary-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#gallery">Gallery</a></li>
+                    <li><a href="hair.html" aria-current="page">Hair Looks</a></li>
+                    <li><a href="makeup.html">Makeup Looks</a></li>
+                </ul>
+
+                <ul class="nav-right">
+                    <li><a href="index.html#booking" class="nav-cta">Book Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="haircut reference-page">
+            <div class="reference-header">
+                <a class="back-link" href="index.html#gallery">← Back to Gallery</a>
+                <p class="services-subtitle">SIGNATURE HAIRSTYLES</p>
+                <h1>Haircut Reference</h1>
+                <p class="reference-lead">
+                    Browse our curated haircut silhouettes and book your favorite look directly with our styling team.
+                </p>
+
+                <div class="filter-bar" role="group" aria-label="Filter haircut styles">
+                    <button type="button" class="filter-btn is-active" data-filter="all">All Styles</button>
+                    <button type="button" class="filter-btn" data-filter="layered">Layered</button>
+                    <button type="button" class="filter-btn" data-filter="textured">Textured</button>
+                    <button type="button" class="filter-btn" data-filter="face-framing">Face-Framing</button>
+                </div>
+            </div>
+
+            <div class="gallery-container">
+                <article class="gallery-card" data-category="layered face-framing">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut1.jpg" data-lightbox-title="Butterfly Cut">
+                        <img src="assets/cut1.jpg" alt="Butterfly Cut layered haircut with airy volume" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Layered · Volume</span>
+                        <h2>Butterfly Cut</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹1,200</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=Butterfly+Cut#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="textured">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut2.jpg" data-lightbox-title="Wolf Cut">
+                        <img src="assets/cut2.jpg" alt="Wolf Cut textured shag haircut" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Textured · Modern</span>
+                        <h2>Wolf Cut</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹1,200</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=Wolf+Cut#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="layered">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut3.jpg" data-lightbox-title="Long Layers">
+                        <img src="assets/cut3.jpg" alt="Long Layers flowing haircut" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Layered · Classic</span>
+                        <h2>Long Layers</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹800</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=Long+Layers#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="layered">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut4.jpg" data-lightbox-title="V-Cut">
+                        <img src="assets/cut4.jpg" alt="V-Cut tapered back haircut" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Layered · Tapered</span>
+                        <h2>V-Cut</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹700</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=V-Cut#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="textured">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut5.jpg" data-lightbox-title="Feather Cut">
+                        <img src="assets/cut5.jpg" alt="Feather Cut soft tapered hair" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Textured · Soft</span>
+                        <h2>Feather Cut</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹900</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=Feather+Cut#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="face-framing layered">
+                    <button type="button" class="gallery-image-btn" data-lightbox-src="assets/cut6.jpg" data-lightbox-title="Curtain Layers">
+                        <img src="assets/cut6.jpg" alt="Curtain Layers face-framing haircut with burgundy highlights" loading="lazy">
+                    </button>
+                    <div class="gallery-info">
+                        <span class="look-tag">Face-Framing · Layers</span>
+                        <h2>Curtain Layers</h2>
+                        <div class="gallery-bottom">
+                            <span>Starting at ₹1,000</span>
+                            <a href="index.html?service=Haircut+%26+Styling&style=Curtain+Layers#booking">Book Look →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <div class="lightbox-backdrop" data-lightbox-close></div>
+        <div class="lightbox-dialog">
+            <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close preview">×</button>
+            <img id="lightboxImage" src="" alt="">
+            <p id="lightboxTitle"></p>
+        </div>
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>Glow &amp; Grace</h2>
+                <p>
+                    Enhance your natural beauty with our
+                    professional salon services.
+                    Experience beauty, care, and confidence.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>14 Roseate Avenue, Indiranagar, Bengaluru</p>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p><a href="mailto:hello@glowandgrace.in">hello@glowandgrace.in</a></p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Opening Hours</h3>
+                <p>Monday – Saturday</p>
+                <p>10:00 AM – 8:00 PM</p>
+                <p>Sunday: 11:00 AM – 5:00 PM</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <div class="social-links">
+                    <a href="index.html#services">Services</a>
+                    <a href="hair.html">Haircut Reference</a>
+                    <a href="makeup.html">Makeup Reference</a>
+                    <a href="index.html#booking">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Glow &amp; Grace Beauty Studio. All Rights Reserved.</p>
+            <p><a href="index.html#booking">Appointments</a> · <a href="index.html#home">Back to Home</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
