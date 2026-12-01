@@ -5,12 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Glow & Grace Beauty Salon — Haircut & styling, facials, bridal & party makeup, manicure, pedicure, and hair spa.">
-    <title>Glow &amp; Grace | Beauty Salon</title>
+    <title>Glow &amp; Grace | Luxury Beauty Studio</title>
 
-    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Italianno&family=Parisienne&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -21,8 +20,7 @@
     <header class="site-header">
         <nav class="navbar" aria-label="Primary navigation">
             <a class="logo" href="#home" aria-label="Glow and Grace Home">
-                <img src="assets/logo.jpg" alt="Glow and Grace Logo" width="52" height="52">
-                <span class="brand-name">Glow &amp; Grace</span>
+                <span class="brand-name">Glow <span>&amp;</span> Grace</span>
             </a>
 
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
@@ -35,15 +33,15 @@
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
-                    <li><a href="hair.html">Hair Looks</a></li>
-                    <li><a href="makeup.html">Makeup Looks</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Lookbooks</a></li>
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
                 </ul>
 
                 <ul class="nav-right">
-                    <li><a href="#booking" class="nav-cta">Book Now</a></li>
                     <li><a href="#contact">Contact</a></li>
+                    <li><a href="#booking" class="nav-cta">Book Now</a></li>
                 </ul>
             </div>
         </nav>
@@ -53,135 +51,156 @@
         <section class="hero-section" id="home">
             <div class="main">
                 <div class="main-left">
-                    <p class="welcome">WELCOME TO GLOW &amp; GRACE</p>
+                    <p class="welcome">LUXURY BEAUTY &amp; SELF-CARE STUDIO</p>
 
-                    <div class="welcome-decoration" aria-hidden="true">
-                        <span></span>
-                        <i>❀</i>
-                        <span></span>
-                    </div>
-
-                    <h1>Where Beauty Meets Elegance</h1>
+                    <h1>Where Beauty Meets <span>Elegance</span></h1>
 
                     <p class="description">
-                        Discover luxury with a touch of care and a
-                        whole lot of confidence. Let us make every
-                        moment of self-care special for you.
+                        Discover bespoke hair artistry, luminous skincare, and refined bridal makeup in a calm, blush-toned sanctuary designed around your confidence.
                     </p>
 
-                    <a href="#booking" class="book-btn">Book Your Appointment</a>
+                    <div class="hero-actions">
+                        <a href="#booking" class="book-btn">Book Appointment</a>
+                        <a href="#services" class="secondary-btn">Explore Services</a>
+                    </div>
 
-                    <p class="tagline">Your beauty, our passion.</p>
+                    <div class="hero-trust" aria-label="Salon highlights">
+                        <div class="trust-item">
+                            <strong>4.9 ★</strong>
+                            <span>Client Rating</span>
+                        </div>
+                        <div class="trust-divider" aria-hidden="true"></div>
+                        <div class="trust-item">
+                            <strong>Certified</strong>
+                            <span>Beauty Artists</span>
+                        </div>
+                        <div class="trust-divider" aria-hidden="true"></div>
+                        <div class="trust-item">
+                            <strong>Curated</strong>
+                            <span>Luxury Products</span>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="main-right">
-                    <img src="assets/bg4.jpg" alt="Glow and Grace Beauty Salon interior and styling" width="736" height="736">
+                    <div class="hero-media-frame">
+                        <img src="assets/bg4.jpg" alt="Glow and Grace Beauty Salon interior and styling" width="736" height="736">
+                        <div class="hero-floating-card">
+                            <span class="floating-kicker">INDIVIDUALIZED CARE</span>
+                            <p>Mon–Sat · 10 AM – 8 PM</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section class="services" id="services">
             <div class="services-heading">
-                <p class="services-subtitle">BEAUTY &amp; SELF CARE</p>
+                <p class="services-subtitle">CURATED TREATMENTS</p>
                 <h2>Our Beauty Services</h2>
                 <p class="services-description">
-                    Indulge in luxury. Embrace your beauty.
-                    Experience the art of self-care with us.
+                    Thoughtfully crafted rituals blending modern technique, gentle botanicals, and personalized styling.
                 </p>
             </div>
 
             <div class="services-container">
                 <article class="service-card">
-                    <img src="assets/cut1.jpg" alt="Haircut and layered hair styling" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/cut1.jpg" alt="Haircut and layered hair styling" loading="lazy">
+                        <span class="price-pill">From ₹500</span>
+                    </div>
                     <div class="service-info">
                         <h3>Haircut &amp; Styling</h3>
                         <p>
-                            Professional haircuts, effortless layers,
-                            and expert hair styling tailored for your
-                            face shape and everyday look.
+                            Precision haircuts, effortless layers, and signature blowouts tailored to your face shape and texture.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹500</span>
+                            <span class="duration-label">45–60 mins</span>
                             <a href="hair.html">Explore Styles →</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="service-card">
-                    <img src="assets/facial.webp" alt="Relaxing facial and skincare treatment" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/facial.webp" alt="Relaxing facial and skincare treatment" loading="lazy">
+                        <span class="price-pill">From ₹800</span>
+                    </div>
                     <div class="service-info">
                         <h3>Facial &amp; Skincare</h3>
                         <p>
-                            Refresh your skin with calming botanical
-                            facials and rejuvenating skincare rituals
-                            for a lasting natural glow.
+                            Calming botanical facials and barrier-restoring hydration rituals for a luminous, glass-skin glow.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹800</span>
+                            <span class="duration-label">60 mins</span>
                             <a href="#booking" data-book-service="Facial & Skincare">Book Service →</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="service-card">
-                    <img src="assets/makeup1.jpg" alt="Soft glam party and bridal makeup" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/makeup1.jpg" alt="Soft glam party and bridal makeup" loading="lazy">
+                        <span class="price-pill">From ₹3,500</span>
+                    </div>
                     <div class="service-info">
-                        <h3>Makeup</h3>
+                        <h3>Bridal &amp; Party Makeup</h3>
                         <p>
-                            Look radiant on every occasion with our
-                            customized party, engagement, and bridal
-                            makeup artistry.
+                            Soft-glam to full-bridal artistry using skin-first formulas engineered for long wear and photography.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹3,500</span>
+                            <span class="duration-label">90–150 mins</span>
                             <a href="makeup.html">Explore Looks →</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="service-card">
-                    <img src="assets/manicure.jpg" alt="Classic and gel manicure treatment" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/manicure.jpg" alt="Classic and gel manicure treatment" loading="lazy">
+                        <span class="price-pill">From ₹400</span>
+                    </div>
                     <div class="service-info">
                         <h3>Manicure</h3>
                         <p>
-                            Pamper your hands with gentle cuticle care,
-                            precision shaping, nourishing massage, and
-                            long-wear nail finishes.
+                            Detailed cuticle refinement, nail shaping, rose-infused hand massage, and glossy gel or classic polish.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹400</span>
+                            <span class="duration-label">45 mins</span>
                             <a href="#booking" data-book-service="Manicure & Pedicure">Book Service →</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="service-card">
-                    <img src="assets/pedicure.jpg" alt="Relaxing spa pedicure treatment" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/pedicure.jpg" alt="Relaxing spa pedicure treatment" loading="lazy">
+                        <span class="price-pill">From ₹500</span>
+                    </div>
                     <div class="service-info">
-                        <h3>Pedicure</h3>
+                        <h3>Spa Pedicure</h3>
                         <p>
-                            Give your feet the care they deserve with
-                            soothing warm-soak exfoliation and restorative
-                            spa pedicure treatments.
+                            Warm mineral soak, gentle exfoliation, heel renewal, and soothing reflexology for refreshed feet.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹500</span>
+                            <span class="duration-label">50 mins</span>
                             <a href="#booking" data-book-service="Manicure & Pedicure">Book Service →</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="service-card">
-                    <img src="assets/hairspa.jpg" alt="Deep conditioning hair spa therapy" loading="lazy">
+                    <div class="card-media">
+                        <img src="assets/hairspa.jpg" alt="Deep conditioning hair spa therapy" loading="lazy">
+                        <span class="price-pill">From ₹1,200</span>
+                    </div>
                     <div class="service-info">
-                        <h3>Hair Spa</h3>
+                        <h3>Nourishing Hair Spa</h3>
                         <p>
-                            Restore shine, strength, and silkiness with
-                            deep-conditioning botanical masks and a
-                            calming scalp massage.
+                            Deep keratin-moisture masks, steam infusion, and calming scalp massage to revive softness and shine.
                         </p>
                         <div class="service-bottom">
-                            <span>Starting at ₹1,200</span>
+                            <span class="duration-label">60 mins</span>
                             <a href="#booking" data-book-service="Hair Spa">Book Service →</a>
                         </div>
                     </div>
@@ -190,82 +209,69 @@
         </section>
 
         <section class="about-team" id="about">
-            <div class="about-content">
-                <p class="about-subtitle">OUR STORY</p>
-                <h2>
-                    Beauty is an art,
-                    <span>and we create it with love.</span>
-                </h2>
+            <div class="about-team-inner">
+                <div class="about-content">
+                    <p class="about-subtitle">OUR PHILOSOPHY</p>
+                    <h2>
+                        Beauty is an art,
+                        <span>crafted with intention.</span>
+                    </h2>
 
-                <p class="about-text">
-                    Welcome to Glow &amp; Grace, where beauty meets
-                    elegance and self-care becomes an experience.
-                    We believe every individual deserves to feel
-                    confident, comfortable, and cared for. Our studio
-                    combines professional artistry, quality products,
-                    and personal attention to bring out your natural beauty.
-                </p>
+                    <p class="about-text">
+                        At Glow &amp; Grace, every appointment begins with an unhurried consultation. We blend clinical hygiene standards, clean salon formulations, and modern editorial artistry so you leave feeling rested and radiant.
+                    </p>
 
-                <p class="about-text">
-                    From signature haircuts to soothing facials
-                    and timeless bridal makeup, our dedicated team is
-                    passionate about making every visit memorable.
-                </p>
+                    <p class="about-text">
+                        Whether you visit for a restorative hair spa, signature layers, or your wedding morning, our specialists tailor every detail to you.
+                    </p>
 
-                <div class="about-highlights">
-                    <div>
-                        <h3>100%</h3>
-                        <p>Hygiene &amp; Care</p>
-                    </div>
-                    <div>
-                        <h3>Expert</h3>
-                        <p>Artists</p>
-                    </div>
-                    <div>
-                        <h3>Luxury</h3>
-                        <p>Experience</p>
+                    <div class="about-highlights">
+                        <div class="stat-box">
+                            <h3>100%</h3>
+                            <p>Sanitized Tools</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>4+</h3>
+                            <p>Senior Artists</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>1:1</h3>
+                            <p>Tailored Care</p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="team-content">
-                <p class="about-subtitle">THE PEOPLE BEHIND THE MAGIC</p>
-                <h2>Meet Our Team</h2>
-                <p class="team-description">
-                    Passionate artists creating calm, confident experiences.
-                </p>
+                <div class="team-content">
+                    <div class="team-header">
+                        <p class="about-subtitle">THE STUDIO TEAM</p>
+                        <h2>Meet Our Specialists</h2>
+                    </div>
 
-                <div class="orbit-container">
                     <div class="orbit-track">
                         <article class="team-card">
                             <img src="assets/makeup5.jpg" alt="Emily Rose, Senior Hair Stylist" loading="lazy">
                             <h3>Emily Rose</h3>
-                            <p>Hair Stylist</p>
+                            <p>Senior Hair Stylist</p>
                         </article>
 
                         <article class="team-card">
                             <img src="assets/makeup4.jpg" alt="Sophia Grace, Lead Makeup Artist" loading="lazy">
                             <h3>Sophia Grace</h3>
-                            <p>Makeup Artist</p>
+                            <p>Lead Makeup Artist</p>
                         </article>
 
                         <article class="team-card">
                             <img src="assets/makeup3.jpg" alt="Olivia Smith, Skin Specialist" loading="lazy">
                             <h3>Olivia Smith</h3>
-                            <p>Skin Specialist</p>
+                            <p>Aesthetician</p>
                         </article>
 
                         <article class="team-card">
                             <img src="assets/makeup2.jpg" alt="Isabella Rose, Nail Artist" loading="lazy">
                             <h3>Isabella Rose</h3>
-                            <p>Nail Artist</p>
+                            <p>Nail Specialist</p>
                         </article>
                     </div>
-                </div>
-
-                <div class="orbit-center">
-                    <p>Glow &amp; Grace</p>
-                    <span>BEAUTY STUDIO</span>
                 </div>
             </div>
         </section>
@@ -274,98 +280,115 @@
             <div class="gal-container">
                 <div class="gallery-heading">
                     <p class="services-subtitle">STYLE INSPIRATION</p>
-                    <h2>Curated Lookbooks</h2>
+                    <h2>Explore Our Lookbooks</h2>
+                    <p class="services-description">
+                        Preview signature finishes and select your favorite reference before your appointment.
+                    </p>
                 </div>
 
                 <div class="gal-grid">
                     <article class="make-ref ref-panel">
-                        <h3 class="make-ref-h2">Makeup Reference</h3>
-                        <p class="make-ref-p">
-                            Enhance your natural beauty with makeup styles designed just for you—from soft glam looks to radiant bridal artistry.
-                        </p>
-                        <a class="make-ref-a" href="makeup.html">Explore Makeup Looks →</a>
+                        <div class="ref-preview">
+                            <img src="assets/makeup1.jpg" alt="Makeup lookbook preview" loading="lazy">
+                        </div>
+                        <div class="ref-body">
+                            <span class="ref-kicker">ARTISTRY COLLECTION</span>
+                            <h3 class="make-ref-h2">Makeup Reference</h3>
+                            <p class="make-ref-p">
+                                From luminous soft-glam finishes to timeless bridal artistry customized for your skin tone and lighting.
+                            </p>
+                            <a class="make-ref-a" href="makeup.html">View Makeup Looks →</a>
+                        </div>
                     </article>
 
                     <article class="hair-ref ref-panel">
-                        <h3 class="make-ref-h2">Haircut Reference</h3>
-                        <p class="make-ref-p">
-                            Your hairstyle is your signature. Browse layered cuts, modern silhouettes, and timeless finishes to find your match.
-                        </p>
-                        <a class="make-ref-a" href="hair.html">Explore Haircut Looks →</a>
+                        <div class="ref-preview">
+                            <img src="assets/cut1.jpg" alt="Haircut lookbook preview" loading="lazy">
+                        </div>
+                        <div class="ref-body">
+                            <span class="ref-kicker">SILHOUETTE ARCHIVE</span>
+                            <h3 class="make-ref-h2">Haircut Reference</h3>
+                            <p class="make-ref-p">
+                                Browse butterfly layers, textured wolf cuts, and face-framing silhouettes crafted for effortless movement.
+                            </p>
+                            <a class="make-ref-a" href="hair.html">View Haircut Looks →</a>
+                        </div>
                     </article>
                 </div>
             </div>
         </section>
 
         <section class="booking-section" id="booking">
-            <div class="booking-image" role="img" aria-label="Glow and Grace salon mirrors and styling chairs">
-                <div class="image-overlay">
-                    <span>GLOW &amp; GRACE</span>
-                    <h2>Beauty is an art.<br>Let us create yours.</h2>
-                    <p>Relax, refresh, and rediscover your natural glow.</p>
+            <div class="booking-wrapper">
+                <div class="booking-image" role="img" aria-label="Glow and Grace pink and gold salon interior">
+                    <div class="image-overlay">
+                        <span>GLOW &amp; GRACE STUDIO</span>
+                        <h2>Reserve your moment of calm &amp; radiance.</h2>
+                        <p>14 Roseate Avenue, Indiranagar · +91 98765 43210</p>
+                    </div>
                 </div>
-            </div>
 
-            <div class="booking-content">
-                <p class="subtitle">YOUR MOMENT OF SELF-CARE</p>
-                <h2>Book Your <span>Appointment</span></h2>
-                <p class="booking-note">
-                    Open Mon–Sat (10:00 AM – 8:00 PM) and Sunday (11:00 AM – 5:00 PM).
-                </p>
+                <div class="booking-content">
+                    <p class="subtitle">APPOINTMENT REQUEST</p>
+                    <h2>Book Your <span>Session</span></h2>
+                    <p class="booking-note">
+                        Open Mon–Sat (10:00 AM – 8:00 PM) · Sunday (11:00 AM – 5:00 PM).
+                    </p>
 
-                <form id="bookingForm" novalidate>
-                    <div class="input-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" required>
-                        <span class="field-error" id="name-error" aria-live="polite"></span>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" name="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel" required>
-                        <span class="field-error" id="phone-error" aria-live="polite"></span>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="service">Select Service</label>
-                        <select id="service" name="service" required>
-                            <option value="">Choose a service</option>
-                            <option value="Haircut & Styling">Haircut &amp; Styling</option>
-                            <option value="Facial & Skincare">Facial &amp; Skincare</option>
-                            <option value="Bridal Makeup">Bridal Makeup</option>
-                            <option value="Party Makeup">Party Makeup</option>
-                            <option value="Manicure & Pedicure">Manicure &amp; Pedicure</option>
-                            <option value="Hair Spa">Hair Spa</option>
-                        </select>
-                        <span class="field-error" id="service-error" aria-live="polite"></span>
-                    </div>
-
-                    <div class="form-row">
+                    <form id="bookingForm" novalidate>
                         <div class="input-group">
-                            <label for="date">Appointment Date</label>
-                            <input type="date" id="date" name="date" required>
-                            <span class="field-error" id="date-error" aria-live="polite"></span>
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+                            <span class="field-error" id="name-error" aria-live="polite"></span>
                         </div>
 
                         <div class="input-group">
-                            <label for="time">Preferred Time</label>
-                            <input type="time" id="time" name="time" required>
-                            <span class="field-error" id="time-error" aria-live="polite"></span>
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel" required>
+                            <span class="field-error" id="phone-error" aria-live="polite"></span>
                         </div>
-                    </div>
 
-                    <div class="input-group">
-                        <label for="message">Additional Notes <span class="optional-tag">(Optional)</span></label>
-                        <textarea id="message" name="message" placeholder="Preferred stylist, inspiration look, or special requirements"></textarea>
-                    </div>
+                        <div class="input-group">
+                            <label for="service">Select Service</label>
+                            <select id="service" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="Haircut & Styling">Haircut &amp; Styling</option>
+                                <option value="Facial & Skincare">Facial &amp; Skincare</option>
+                                <option value="Bridal Makeup">Bridal Makeup</option>
+                                <option value="Party Makeup">Party Makeup</option>
+                                <option value="Manicure & Pedicure">Manicure &amp; Pedicure</option>
+                                <option value="Hair Spa">Hair Spa</option>
+                            </select>
+                            <span class="field-error" id="service-error" aria-live="polite"></span>
+                        </div>
 
-                    <button type="submit" class="booking-btn">
-                        RESERVE YOUR MOMENT →
-                    </button>
-                </form>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="date">Appointment Date</label>
+                                <input type="date" id="date" name="date" required>
+                                <span class="field-error" id="date-error" aria-live="polite"></span>
+                            </div>
 
-                <div id="bookingConfirmation" class="booking-confirmation" hidden aria-live="polite"></div>
-                <div id="savedBookings" class="saved-bookings" hidden></div>
+                            <div class="input-group">
+                                <label for="time">Preferred Time</label>
+                                <input type="time" id="time" name="time" required>
+                                <span class="field-error" id="time-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message">Additional Notes <span class="optional-tag">(Optional)</span></label>
+                            <textarea id="message" name="message" placeholder="Preferred stylist, reference look, or special notes"></textarea>
+                        </div>
+
+                        <button type="submit" class="booking-btn">
+                            Confirm Appointment Request →
+                        </button>
+                    </form>
+
+                    <div id="bookingConfirmation" class="booking-confirmation" hidden aria-live="polite"></div>
+                    <div id="savedBookings" class="saved-bookings" hidden></div>
+                </div>
             </div>
         </section>
     </main>
@@ -375,28 +398,25 @@
             <div class="footer-box">
                 <h2>Glow &amp; Grace</h2>
                 <p>
-                    Enhance your natural beauty with our
-                    professional salon services.
-                    Experience beauty, care, and confidence.
+                    A modern blush-toned beauty studio dedicated to thoughtful self-care, refined hair artistry, and luminous skin.
                 </p>
             </div>
 
             <div class="footer-box">
-                <h3>Contact Us</h3>
+                <h3>Visit &amp; Contact</h3>
                 <p>14 Roseate Avenue, Indiranagar, Bengaluru</p>
                 <p><a href="tel:+919876543210">+91 98765 43210</a></p>
                 <p><a href="mailto:hello@glowandgrace.in">hello@glowandgrace.in</a></p>
             </div>
 
             <div class="footer-box">
-                <h3>Opening Hours</h3>
-                <p>Monday – Saturday</p>
-                <p>10:00 AM – 8:00 PM</p>
+                <h3>Studio Hours</h3>
+                <p>Monday – Saturday: 10:00 AM – 8:00 PM</p>
                 <p>Sunday: 11:00 AM – 5:00 PM</p>
             </div>
 
             <div class="footer-box">
-                <h3>Quick Links</h3>
+                <h3>Navigation</h3>
                 <div class="social-links">
                     <a href="#services">Services</a>
                     <a href="hair.html">Haircut Reference</a>

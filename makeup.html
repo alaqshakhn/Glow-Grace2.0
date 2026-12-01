@@ -7,10 +7,9 @@
     <meta name="description" content="Explore Glow & Grace makeup artistry inspiration — Soft Glam, Pink Flush, Full Glam, Smokey Eye, Glass Skin, and Bold Editorial looks.">
     <title>Makeup Reference | Glow &amp; Grace</title>
 
-    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Italianno&family=Parisienne&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -21,8 +20,7 @@
     <header class="site-header">
         <nav class="navbar" aria-label="Primary navigation">
             <a class="logo" href="index.html#home" aria-label="Glow and Grace Home">
-                <img src="assets/logo.jpg" alt="Glow and Grace Logo" width="52" height="52">
-                <span class="brand-name">Glow &amp; Grace</span>
+                <span class="brand-name">Glow <span>&amp;</span> Grace</span>
             </a>
 
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
@@ -35,15 +33,15 @@
                 <ul class="nav-links">
                     <li><a href="index.html#home">Home</a></li>
                     <li><a href="index.html#services">Services</a></li>
-                    <li><a href="index.html#about">About Us</a></li>
-                    <li><a href="index.html#gallery">Gallery</a></li>
-                    <li><a href="hair.html">Hair Looks</a></li>
-                    <li><a href="makeup.html" aria-current="page">Makeup Looks</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#gallery">Lookbooks</a></li>
+                    <li><a href="hair.html">Hair</a></li>
+                    <li><a href="makeup.html" aria-current="page">Makeup</a></li>
                 </ul>
 
                 <ul class="nav-right">
-                    <li><a href="index.html#booking" class="nav-cta">Book Now</a></li>
                     <li><a href="#contact">Contact</a></li>
+                    <li><a href="index.html#booking" class="nav-cta">Book Now</a></li>
                 </ul>
             </div>
         </nav>
@@ -52,7 +50,7 @@
     <main>
         <section class="makeup reference-page">
             <div class="reference-header">
-                <a class="back-link" href="index.html#gallery">← Back to Gallery</a>
+                <a class="back-link" href="index.html#gallery">← Back to Lookbooks</a>
                 <p class="services-subtitle">ARTISTRY LOOKBOOK</p>
                 <h1>Makeup Reference</h1>
                 <p class="reference-lead">
@@ -71,12 +69,13 @@
                 <article class="gallery-card" data-category="natural party">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup1.jpg" data-lightbox-title="Soft Glam">
                         <img src="assets/makeup1.jpg" alt="Soft Glam radiant makeup look" loading="lazy">
+                        <span class="price-pill">From ₹3,500</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Party · Luminous</span>
                         <h2>Soft Glam</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹3,500</span>
+                            <span class="duration-label">90 mins · Lashes incl.</span>
                             <a href="index.html?service=Party+Makeup&style=Soft+Glam#booking">Book Look →</a>
                         </div>
                     </div>
@@ -85,12 +84,13 @@
                 <article class="gallery-card" data-category="natural">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup2.jpg" data-lightbox-title="Pink Flush">
                         <img src="assets/makeup2.jpg" alt="Pink Flush rosy monochrome makeup look" loading="lazy">
+                        <span class="price-pill">From ₹3,500</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Natural · Rosy</span>
                         <h2>Pink Flush</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹3,500</span>
+                            <span class="duration-label">75 mins · Skin prep incl.</span>
                             <a href="index.html?service=Party+Makeup&style=Pink+Flush#booking">Book Look →</a>
                         </div>
                     </div>
@@ -99,12 +99,13 @@
                 <article class="gallery-card" data-category="bridal party">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup3.jpg" data-lightbox-title="Full Glam">
                         <img src="assets/makeup3.jpg" alt="Full Glam sculpted evening and bridal makeup" loading="lazy">
+                        <span class="price-pill">From ₹12,000</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Bridal · Sculpted</span>
                         <h2>Full Glam</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹12,000</span>
+                            <span class="duration-label">150 mins · Hair styling</span>
                             <a href="index.html?service=Bridal+Makeup&style=Full+Glam#booking">Book Look →</a>
                         </div>
                     </div>
@@ -113,12 +114,13 @@
                 <article class="gallery-card" data-category="party bridal">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup4.jpg" data-lightbox-title="Smokey Eye">
                         <img src="assets/makeup4.jpg" alt="Smokey Eye evening makeup look" loading="lazy">
+                        <span class="price-pill">From ₹4,500</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Party · Dramatic Eye</span>
                         <h2>Smokey Eye</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹4,500</span>
+                            <span class="duration-label">90 mins · Waterproof</span>
                             <a href="index.html?service=Party+Makeup&style=Smokey+Eye#booking">Book Look →</a>
                         </div>
                     </div>
@@ -127,12 +129,13 @@
                 <article class="gallery-card" data-category="natural">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup5.jpg" data-lightbox-title="Glass Skin">
                         <img src="assets/makeup5.jpg" alt="Glass Skin dewy glowing makeup finish" loading="lazy">
+                        <span class="price-pill">From ₹4,000</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Dewy · Fresh</span>
                         <h2>Glass Skin</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹4,000</span>
+                            <span class="duration-label">80 mins · Hydration mist</span>
                             <a href="index.html?service=Party+Makeup&style=Glass+Skin#booking">Book Look →</a>
                         </div>
                     </div>
@@ -141,12 +144,13 @@
                 <article class="gallery-card" data-category="bridal">
                     <button type="button" class="gallery-image-btn" data-lightbox-src="assets/makeup6.jpg" data-lightbox-title="Bold Editorial">
                         <img src="assets/makeup6.jpg" alt="Bold Editorial bridal and statement lip makeup" loading="lazy">
+                        <span class="price-pill">From ₹15,000</span>
                     </button>
                     <div class="gallery-info">
                         <span class="look-tag">Bridal · Statement</span>
                         <h2>Bold Editorial</h2>
                         <div class="gallery-bottom">
-                            <span>Starting at ₹15,000</span>
+                            <span class="duration-label">150 mins · Trial option</span>
                             <a href="index.html?service=Bridal+Makeup&style=Bold+Editorial#booking">Book Look →</a>
                         </div>
                     </div>
@@ -169,28 +173,25 @@
             <div class="footer-box">
                 <h2>Glow &amp; Grace</h2>
                 <p>
-                    Enhance your natural beauty with our
-                    professional salon services.
-                    Experience beauty, care, and confidence.
+                    A modern blush-toned beauty studio dedicated to thoughtful self-care, refined hair artistry, and luminous skin.
                 </p>
             </div>
 
             <div class="footer-box">
-                <h3>Contact Us</h3>
+                <h3>Visit &amp; Contact</h3>
                 <p>14 Roseate Avenue, Indiranagar, Bengaluru</p>
                 <p><a href="tel:+919876543210">+91 98765 43210</a></p>
                 <p><a href="mailto:hello@glowandgrace.in">hello@glowandgrace.in</a></p>
             </div>
 
             <div class="footer-box">
-                <h3>Opening Hours</h3>
-                <p>Monday – Saturday</p>
-                <p>10:00 AM – 8:00 PM</p>
+                <h3>Studio Hours</h3>
+                <p>Monday – Saturday: 10:00 AM – 8:00 PM</p>
                 <p>Sunday: 11:00 AM – 5:00 PM</p>
             </div>
 
             <div class="footer-box">
-                <h3>Quick Links</h3>
+                <h3>Navigation</h3>
                 <div class="social-links">
                     <a href="index.html#services">Services</a>
                     <a href="hair.html">Haircut Reference</a>
